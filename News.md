@@ -4,4 +4,6 @@ The news functionality in our application displays articles related to Business 
 
 ## Implementation
 
-Using the articles source file [articles.json](../blob/main/website/api/articles.json), which was created by making multiple requests to https://newsapi.org/ and combining the results, news articles are displayed by using functions and logic seen in [get_articles.py](../blob/main/website/api/get_articles.py), and then formatted in [NewsArticle.jsx](../blob/main/website/src/components/NewsArticle.jsx) and [NewsData.jsx](../blob/main/website/src/components/NewsData.jsx)
+Using the articles source file [articles.json](../blob/main/website/api/articles.json), which was created by making multiple requests to https://newsapi.org/ and combining the results. News articles are displayed by using functions and logic seen in [get_articles.py](../blob/main/website/api/get_articles.py), and then formatted in [NewsArticle.jsx](../blob/main/website/src/components/NewsArticle.jsx) and [NewsData.jsx](../blob/main/website/src/components/NewsData.jsx).
+
+In the future, News articles will be acquired by sending requests to the [SQL Server](https://github.com/christianbookout/SENG-371-Project/wiki/MySQL-Database)
