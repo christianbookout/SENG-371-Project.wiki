@@ -6,7 +6,7 @@ Digital Beginner Stock Trading is a website designed to help people new to the s
 
 ## Website Location
 
-The website is available at https://seng-371.web.app/dashboard.
+The website is available at https://seng-371.web.app/dashboard. This is a partial implementation and the current changes of the app are not hosted on this website. 
 
 ## Wiki Navigation
 
