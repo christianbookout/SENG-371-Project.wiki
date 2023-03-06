@@ -24,4 +24,4 @@ Ensure you're in `website` directory.
 
 This will spin up two docker containers - one for Flask and one for Node.
 
-TODO what port, ip?
+Currently, in the development environment, the ip and port of Node is on `localhost:3000`, and Flask is on `localhost:5000`. For more information on how to use the Flask api on `localhost:5000`, view [the API page](https://github.com/christianbookout/SENG-371-Project/wiki/API)
