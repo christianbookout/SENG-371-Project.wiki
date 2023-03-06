@@ -1,1 +1,2 @@
-TODO
+Our website will use an SQL Database for storing user login information, stock data, and information related to news articles.
+Currently, this SQL database is hosted and functional, but is not in use yet for storing data for our application. This will begin to be used for our web application starting in Milestone 3.
