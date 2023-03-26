@@ -1,12 +1,16 @@
-Website: https://seng-371.web.app/
-
 Previous Version:
-* Alpha 0.01 (Assignment 1)
+* Alpha 0.01 (Milestone 1)
     * Simple web UI
     * No backend
 
-Current version: 
-* Alpha 0.02 (Assignment 2)
+Previous version: 
+* Alpha 0.02 (Milestone 2)
     * More sophisticated UI with some working tabs
     * API backend in Flask with partial stored data integration
     * Automated testing with CI/CD in Github Actions
+
+* Release 1.0 (Milestone 3) 
+    * FinnHub API used for real-time stock data
+    * SQL Database in use for storing user information 
+    * Users can buy/sell stocks with full functionality
+    * Stock data supports extra features, such as stock graphs, looking up specific stocks, etc.
