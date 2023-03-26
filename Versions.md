@@ -10,7 +10,7 @@ Previous version:
     * Automated testing with CI/CD in Github Actions
 
 * Release 1.0 (Milestone 3) 
-    * FinnHub API used for real-time stock data
+    * [Finnhub API](https://finnhub.io) used for real-time stock data
     * SQL Database in use for storing user information 
     * Users can buy/sell stocks with full functionality
     * Stock data supports extra features, such as stock graphs, looking up specific stocks, etc.
