@@ -1,4 +1,22 @@
-Our website will use an SQL Database for storing user login information, stock data, and information related to news articles.
-Currently, this SQL database has been configured, and is hosted and functional, but is not in use yet for storing data for our application.
+Our website will use an SQL Database for storing all user information, such as login credentials, balances, and stocks that they hold.
+Currently, this SQL database has been configured, and is hosted by one of our team members and functional for our web application.
 
-The SQL Database will be used for our web application starting in Milestone 3.
+## Schema 
+
+![Visual Representation of our Database Schema](https://cdn.discordapp.com/attachments/1062143818700443689/1088340350948626442/image.png)
+
+## Example code call to our SQL Database 
+```python
+def create_user(request):
+    name = request.json.get("fullname")
+    email = request.json['email'] 
+    password = request.json['password']
+    date = date.today()
+    user = get_user(email)
+    query = f"INSERT INTO Users(fullname, email, password, balance, created_at) VALUES ('{name}', '{email}', '{password}', 25000, '{date}');"
+    args = (name, email, password, date)
+    send_query(db, query, args)
+    return user
+```
+## Integration within the application
+Using our [FinnHub API](https://github.com/christianbookout/SENG-371-Project/wiki/API), when a user purchases a stock in our web application, that stock will be added to their portfolio and stored using our SQL server. This allows users to be able keep the same stocks upon logging in and out of our web application, as stocks will be attached to their accounts.
