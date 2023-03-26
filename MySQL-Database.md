@@ -6,7 +6,7 @@ Using the [FinnHub API](https://github.com/christianbookout/SENG-371-Project/wik
 
 ## Schema 
 
-![Visual Representation of our Database Schema](https://cdn.discordapp.com/attachments/1062143818700443689/1088340350948626442/image.png)
+![Visual Representation of our Database Schema](https://imgur.com/1mTLjj4)
 
 ## Example code call to our SQL Database 
 ```python
