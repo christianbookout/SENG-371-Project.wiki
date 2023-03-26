@@ -9,6 +9,7 @@ Previous version:
     * API backend in Flask with partial stored data integration
     * Automated testing with CI/CD in Github Actions
 
+Current version:
 * Release 1.0 (Milestone 3) 
     * [Finnhub API](https://finnhub.io) used for real-time stock data
     * SQL Database in use for storing user information 
