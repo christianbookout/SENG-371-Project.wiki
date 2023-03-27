@@ -37,7 +37,7 @@ The search bar has proper error handling, showing a loading screen and an approp
 When a ticker symbol is entered, lots of information including daily high, low, and current price are shown for the stock graph. At the time of writing the Plotly API is down, but there is normally a stock graph as well:
 
  
-![NVDA](https://user-images.githubusercontent.com/78236293/227837242-2a934e42-d55a-4a97-ace2-1575b90eb435.jpg)
+<img width="1497" alt="Screen_Shot_2023-03-26_at_11 43 57_PM" src="https://user-images.githubusercontent.com/80449323/227862235-24300230-6b9f-4bbe-8b75-23a2d7880797.png">
 
 When the user clicks to buy a stock, they are presented with a form similar to the sell form , showing them information about their current and potential new balance:
 
