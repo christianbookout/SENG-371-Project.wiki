@@ -1,6 +1,6 @@
 This section walks through the functionality of the web app
 
-## Sign up / Log in
+# Sign up / Log in
 
 When the website is first visited, the user is met with the homepage:
 
@@ -12,7 +12,7 @@ If the user already has an account, they can simply enter their email and passwo
 
 Once an email and password is entered and submitted here, a new user will be created with a $25000 balance and they will be taken to the main website.
 
-## Buying and selling stocks
+# Buying and selling stocks
 
 The list of stocks that a user owns can be seen on the sell page as seen below. The user has the option to view more info on the stock, or click the sell button to sell some or all of their stock.
 
@@ -45,7 +45,7 @@ When the user clicks to buy a stock, they are presented with a form similar to t
 
 After the user clicks buy, their stocks and balance are updated.
 
-## News
+# News
 
 There is also a news feature, where the user can see business related news that they might want to consider when buying or selling stocks. The news also has a date added to it so the user can be sure that the info they're looking at is relevant to their investing.
 
