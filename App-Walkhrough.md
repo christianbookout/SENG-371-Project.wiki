@@ -1,4 +1,3 @@
-# App Walkthrough
 This section walks through the functionality of the web app
 
 ## Sign up / Log in
