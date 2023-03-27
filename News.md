@@ -1,6 +1,6 @@
 The news functionality in our application displays articles related to Business and Stocks to help users predict if certain stocks will rise/fall in value.
 
-Example: A user is trying to decide whether to invest in Air Canada, but then reads a news article stating that Air Canada is going bankrupt.
+Example: A user is trying to decide whether to invest in Air Canada, but then reads a news article stating that Air Canada is going bankrupt. As a result, the user does not invest in Air Canada and prevents a loss from occurring.
 
 ## Visualization
 ![](https://github.com/christianbookout/SENG-371-Project/blob/main/NewsImplementation.png)
