@@ -1,9 +1,10 @@
 The news application has an internal API for integration with any stored information including JSON files and any data in the [MySQL database](https://github.com/christianbookout/SENG-371-Project/wiki/MySQL-Database).
 
-## Finnhub
+## External
+
 This website uses the [Finnhub](https://finnhub.io) API for all stock market information. The free tier provides live data (15 minutes delayed) about specific stocks, price history, company information, and more at a rate of 60 calls per minute. The API documentation can be found [here](https://finnhub.io/docs/api). For this website we use Finnhub to get the stock candles for the charts, company information (name) and the daily price data.
 
-## All requests
+## Internal
 
 * GET: `/`
     * Get the home message: "Welcome to the News API!"
