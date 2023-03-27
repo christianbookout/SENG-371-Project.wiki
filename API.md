@@ -6,6 +6,8 @@ This website uses the [Finnhub](https://finnhub.io) API for all stock market inf
 
 ## Internal
 
+Internally, we wrote a Flask server to function as an API which interfaces with our database.
+
 * GET: `/`
     * Get the home message: "Welcome to the News API!"
 
