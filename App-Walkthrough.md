@@ -34,7 +34,7 @@ The search bar has proper error handling, showing a loading screen and an approp
 
 ![Not Found](https://user-images.githubusercontent.com/78236293/227837083-58c96dee-a0cf-44bb-bfb6-792e158dcf99.jpg)
 
-When a ticker symbol is entered, lots of information including daily high, low, and current price are shown for the stock graph. At the time of writing the Plotly API is down, but there is normally a stock graph as well:
+When a ticker symbol is entered, lots of information including daily high, low, and current price are shown for the stock graph. A stock graph is included as well, where the user can view daily, weekly, monthly, or yearly view for a certain stock.
 
  
 <img width="1497" alt="Screen_Shot_2023-03-26_at_11 43 57_PM" src="https://user-images.githubusercontent.com/80449323/227862235-24300230-6b9f-4bbe-8b75-23a2d7880797.png">
