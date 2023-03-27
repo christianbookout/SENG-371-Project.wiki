@@ -4,9 +4,9 @@ Welcome to the SENG-371-Project wiki!
 
 Digital Beginner Stock Trading is a website designed to help people new to the stock market learn how to buy, sell and invest without putting their own money at risk. Each user gets simulated money with which they can trade "real" stocks and watch them rise and fall with the live stock market. The website will give advice as to when a user is making good / bad trades, display up to date stock related news, and provide comparisons to alternative investing methods.
 
-## Website Location
+## Website Hosting
 
-The website is available at https://seng-371.web.app/dashboard. This is a partial implementation and the current changes of the app are not hosted on this website. 
+To host the website locally, view [the page on running Flask and Node through Docker](https://github.com/christianbookout/SENG-371-Project/wiki/Running-Flask-and-Node-in-Docker). You will be able to access the Node server on `127.0.0.1:3000` and the Flask API on `127.0.0.1:5000`. 
 
 ## Wiki Navigation
 
