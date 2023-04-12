@@ -40,15 +40,17 @@ When a ticker symbol is entered, lots of information including daily high, low, 
  
 <img width="1497" alt="Screen_Shot_2023-03-26_at_11 43 57_PM" src="https://user-images.githubusercontent.com/80449323/227862235-24300230-6b9f-4bbe-8b75-23a2d7880797.png">
 
-When the user clicks to buy a stock, they are presented with a form similar to the sell form , showing them information about their current and potential new balance:
+When the user clicks to buy a stock, they are presented with a form similar to the sell form , showing them information about their current and potential new balance. When the user clicks buy, their stocks and balance are updated.
 
 ![Buy Form](https://user-images.githubusercontent.com/78236293/227837327-fcb17925-000e-4546-8b86-6e7885e3b4a6.jpg)
 
-After the user clicks buy, their stocks and balance are updated.
+# Analytics
+
+The analytics tab shows information about a user's past trades.
 
 ![Analytics](https://user-images.githubusercontent.com/80449323/231420366-3fea090a-bb6e-488f-b72b-73611648bbc6.jpg)
 
-Additionally, there is an analytics tab to show a user's trade history, including their best and worst trades.
+Here it displays a user's trade history, including their best and worst trades.
 
 # News
 
