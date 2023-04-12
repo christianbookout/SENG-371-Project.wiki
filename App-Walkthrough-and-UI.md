@@ -1,4 +1,4 @@
-This section walks through the functionality of the web app
+This section walks through the functionality of the web app and showcases the associated UI at each step.
 
 # Sign up / Log in
 
@@ -30,9 +30,10 @@ On the buy page, the user is initially given a search bar to look up stocks by t
 
 ![Empty Buy](https://user-images.githubusercontent.com/78236293/227836942-0bb8b836-ff25-48d0-b765-0ee99e490cf6.jpg)
 
-The search bar has proper error handling, showing a loading screen and an appropriate error message when the ticker symbol doesn't match a stock:
+The search bar has proper error handling, showing a loading screen and an appropriate error message when the ticker symbol doesn't match a stock, it also informs the user that only stocks on the NASDAQ (American) stock index are displayed:
 
-![Not Found](https://user-images.githubusercontent.com/78236293/227837083-58c96dee-a0cf-44bb-bfb6-792e158dcf99.jpg)
+![NotFound](https://user-images.githubusercontent.com/80449323/231420968-10c58501-ce47-4528-97fe-c82784811fcc.png)
+
 
 When a ticker symbol is entered, lots of information including daily high, low, and current price are shown for the stock graph. A stock graph is included as well, where the user can see daily, weekly, monthly, or yearly view for a certain stock.
 
@@ -44,6 +45,10 @@ When the user clicks to buy a stock, they are presented with a form similar to t
 ![Buy Form](https://user-images.githubusercontent.com/78236293/227837327-fcb17925-000e-4546-8b86-6e7885e3b4a6.jpg)
 
 After the user clicks buy, their stocks and balance are updated.
+
+![Analytics](https://user-images.githubusercontent.com/80449323/231420366-3fea090a-bb6e-488f-b72b-73611648bbc6.jpg)
+
+Additionally, there is an analytics tab to show a user's trade history, including their best and worst trades.
 
 # News
 
